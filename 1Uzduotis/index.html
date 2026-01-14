@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Mašinu servisas</h1>
+
+    <form id="prekesForma">
+      <input type="text" id="prekesPavadinimas" placeholder="Pavadinimas" required />
+      <input type="number" id="prekesKaina" placeholder="Kaina" required />
+      <input type="text" id="prekesNuotrauka" placeholder="Nuotraukos URL" required />
+      <input type="text" id="prekesVieta" placeholder="Pardavimo vieta" required />
+      <textarea id="prekesAprasymas" placeholder="Aprašymas"></textarea>
+      <button type="submit">Pridėti prekę</button>
+    </form>
+
+    <h2>Visos prekės</h2>
+    <div id="prekiuSarasas"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

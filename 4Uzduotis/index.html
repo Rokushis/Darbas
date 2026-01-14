@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Prekių katalogas</h1>
+
+    <button onclick="rodytiForma()">Pridėti naują prekę</button>
+
+    <div id="katalogas"></div>
+
+    <div id="forma" class="paslepta">
+      <h2>Pridėti prekę</h2>
+
+      <input id="pavadinimas" type="text" placeholder="Prekės pavadinimas" /><br />
+      <input id="kaina" type="text" placeholder="Kaina (€)" /><br />
+      <input id="nuotrauka" type="text" placeholder="Nuotraukos URL" /><br />
+
+      <button onclick="pridetiPreke()">Išsaugoti</button>
+      <button onclick="griztiAtgal()">Grįžti į katalogą</button>
+
+      <p id="zinute"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

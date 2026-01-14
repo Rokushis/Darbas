@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Prekių katalogas</h1>
+
+    <h2>Pridėti naują prekę</h2>
+    <form id="addForm">
+      <input type="text" id="name" placeholder="Pavadinimas" required /><br />
+      <input type="number" id="price" placeholder="Kaina" required /><br />
+      <input type="text" id="image" placeholder="Nuotraukos URL" required /><br />
+      <input type="text" id="location" placeholder="Pardavimo vieta" required /><br />
+      <textarea id="description" placeholder="Aprašymas"></textarea><br />
+      <button type="submit">Pridėti prekę</button>
+    </form>
+
+    <div id="productList"></div>
+
+    <div id="prekeDetales"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

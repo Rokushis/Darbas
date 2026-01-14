@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Visos prekės</h1>
+    <div class="grid" id="productList"></div>
+
+    <script src="script.js"></script>
+    <script>
+      const container = document.getElementById("productList")
+
+      const sorted = products.sort((a, b) => a.price - b.price)
+
+      sorted.forEach((product) => {
+        const card = document.createElement("div")
+        card.className = "card"
+
+        card.innerHTML = `
+          <img src="${product.image}">
+          <h3>${product.name}</h3>
+          <p>${product.price} €</p>
+        `
+
+        card.onclick = () => {
+          window.location.href = `product.html?id=${product.id}`
+        }
+
+        container.appendChild(card)
+      })
+    </script>
+  </body>
+</html>
